@@ -1,0 +1,32 @@
+# ## .gitignore File for QR Code Project ##
+
+# Ignore Datasets and Large Data Files
+# This uses wildcards to ignore any file ending in these extensions
+*.npy
+*.npz
+*.zip
+
+# Ignore the large unzipped data directory
+QR codes/
+
+# Ignore Trained Model Weights
+*.h5
+*.pth
+
+# Ignore Node.js dependencies folder
+node_modules/
+credentials.db
+
+# Ignore Python Virtual Environments & Cache
+__pycache__/
+*.pyc
+.venv/
+mlenv310/
+miniconda/
+qr_env/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore macOS system files
+.DS_Store
